@@ -1,0 +1,28 @@
+{
+  "name": "impresora_virtual",
+  "version": "1.0.0",
+  "description": "Imprimir desde android a PC",
+  "license": "ISC",
+  "author": "ichpas",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js"
+  },
+  "dependencies": {
+    "axios": "^1.13.2",
+    "chalk": "^4.1.2",
+    "cors": "^2.8.5",
+    "dotenv": "^16.0.0",
+    "escpos": "^3.0.0-alpha.6",
+    "escpos-usb": "^3.0.0-alpha.4",
+    "express": "^5.1.0",
+    "express-fileupload": "^1.5.2",
+    "pdf-to-printer": "^5.6.1",
+    "pdfkit": "^0.13.0",
+    "puppeteer": "^24.30.0",
+    "qrcode-terminal": "^0.12.0",
+    "whatsapp-web.js": "^1.34.2"
+  }
+}

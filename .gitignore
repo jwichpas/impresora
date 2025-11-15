@@ -1,0 +1,51 @@
+# Dependencias
+node_modules/
+package-lock.json
+yarn.lock
+
+# Variables de entorno
+.env
+.env.local
+.env.*.local
+
+# Archivos de sesión de WhatsApp
+session_impresora/
+.wwebjs_cache/
+.wwebjs_auth/
+.wwebjs_auth
+
+# Archivos temporales
+tmp/
+*.tmp
+*.temp
+
+# Archivos de PDFs descargados/generados
+*.pdf
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*.swn
+*.sublime-workspace
+.DS_Store
+
+# Compilados
+dist/
+build/
+
+# Cache
+.cache/
+.parcel-cache/
+
+# Node
+.npm/
+.node_repl_history
